@@ -7,7 +7,7 @@ import App from "./App";
 import { store } from "./redux/store";
 import "leaflet/dist/leaflet.css";
 import "./styles/global.css";
-import "./styles/navbar.css";
+import "./styles/Navbar.css";
 import "./styles/hotelList.css";
 import "./styles/hotelForm.css";
 import "./styles/hotelDetail.css";
@@ -21,3 +21,4 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     </HelmetProvider>
   </Provider>
 );
+
