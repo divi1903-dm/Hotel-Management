@@ -1,0 +1,9 @@
+.detail { background: #fff; padding: 20px; border-radius: 12px; margin-top: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.detail-img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; margin-bottom: 16px; }
+.detail h2 { color: #0b2545; margin-bottom: 8px; }
+.detail p { margin-bottom: 8px; }
+.map-box { height: 320px; margin-top: 16px; border-radius: 10px; overflow: hidden; }
+
+@media (max-width: 600px) {
+  .map-box { height: 260px; }
+}

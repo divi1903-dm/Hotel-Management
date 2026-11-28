@@ -1,0 +1,9 @@
+.form { background: #fff; padding: 20px; border-radius: 10px; max-width: 600px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.form-group { margin-bottom: 14px; flex: 1; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+.form-row { display: flex; gap: 14px; }
+.preview { margin-top: 10px; width: 220px; height: 140px; object-fit: cover; border-radius: 8px; }
+
+@media (max-width: 600px) {
+  .form-row { flex-direction: column; gap: 0; }
+}
